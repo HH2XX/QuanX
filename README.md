@@ -1,46 +1,18 @@
 # HH2XX QuanX
 
-Quantumult X 签到任务及附加组件配置。
+适用于 Quantumult X 的应用图标集。所有图标均为 144 × 144 像素的 PNG 图片。
 
-## 使用方式
+## 导入图标集
 
-### 添加定时任务
+在已安装 Quantumult X 的设备上，使用 Safari 打开[一键导入链接](https://quantumult.app/x/open-app/ui?module=gallery&type=icon&action=add&content=%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FHH2XX%2FQuanX%2Fmain%2Ficon%2Fqx.json%22%5D)，按提示确认。
 
-在 Quantumult X 的任务订阅中添加：
-
-```text
-https://raw.githubusercontent.com/HH2XX/QuanX/refs/heads/main/Tasks/task.json
-```
-
-### 添加附加组件
-
-各任务目录中的 `.snippet` 文件用于附加组件入口。例如：
+也可以手动导入。复制下方订阅地址，在 Quantumult X 中长按任一策略组，选择「图标」，点击右上角的「＋」，粘贴地址并确认。
 
 ```text
-https://raw.githubusercontent.com/HH2XX/QuanX/refs/heads/main/Tasks/CalShot/CalShot.snippet
+https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx.json
 ```
 
-添加后打开对应 App，触发一次匹配请求，脚本会自动保存 Cookie 或请求头。首次使用前请确保已开启 Quantumult X 的 MitM，并安装证书。
+## 目录
 
-### 手动导入
-
-各任务目录中的 `.conf` 文件包含重写、定时任务和 MitM 配置，可在 Quantumult X 中手动导入。`.snippet` 仅用于附加组件，不包含 `[rewrite_local]`、`[task_local]` 或 `[mitm]` 配置段。
-
-## 目录结构
-
-```text
-Tasks/
-├── task.json       # 任务订阅清单
-├── 任务目录/
-│   ├── *.js        # 签到及凭据获取脚本
-│   ├── *.snippet   # 附加组件规则
-│   └── *.conf      # 完整 Quantumult X 配置
-icon/               # 任务图标
-```
-
-## 注意事项
-
-- 不同任务需要对应 App 的登录状态或 Cookie。
-- Cookie、请求头等敏感信息仅保存在本地 Quantumult X 环境中，请勿提交到仓库。
-- 任务接口或 App 改版后可能需要更新脚本规则。
-- 请合理设置任务频率，遵守相关服务的使用条款。
+- [icon/qx.json](icon/qx.json) 包含图标名称和图片直链。
+- [icon/qx/](icon/qx/) 存放 PNG 图标，文件名去掉扩展名后即为图标名称。

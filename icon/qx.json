@@ -1,0 +1,182 @@
+{
+  "name": "HH2XX QuanX",
+  "description": "Quantumult X 应用图标集 Updated: 2026年12月25日",
+  "icons": [
+    {
+      "name": "52pojie",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/52pojie.png"
+    },
+    {
+      "name": "Alittle",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Alittle.png"
+    },
+    {
+      "name": "Alyp",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Alyp.png"
+    },
+    {
+      "name": "BaiDuTieBa",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/BaiDuTieBa.png"
+    },
+    {
+      "name": "Bilibili",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Bilibili.png"
+    },
+    {
+      "name": "CalShot",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/CalShot.png"
+    },
+    {
+      "name": "Gd",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Gd.png"
+    },
+    {
+      "name": "GLaDOS",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/GLaDOS.png"
+    },
+    {
+      "name": "Gqsh",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Gqsh.png"
+    },
+    {
+      "name": "HaiJiaoSheQu",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/HaiJiaoSheQu.png"
+    },
+    {
+      "name": "Hldc",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Hldc.png"
+    },
+    {
+      "name": "Hongze",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Hongze.png"
+    },
+    {
+      "name": "Hzh",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Hzh.png"
+    },
+    {
+      "name": "Kugou",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Kugou.png"
+    },
+    {
+      "name": "KuGou_CV",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/KuGou_CV.png"
+    },
+    {
+      "name": "KuWo",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/KuWo.png"
+    },
+    {
+      "name": "Lc",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Lc.png"
+    },
+    {
+      "name": "LKXDYF",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/LKXDYF.png"
+    },
+    {
+      "name": "Lnj",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Lnj.png"
+    },
+    {
+      "name": "Mi",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Mi.png"
+    },
+    {
+      "name": "Midea",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Midea.png"
+    },
+    {
+      "name": "Mixc",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Mixc.png"
+    },
+    {
+      "name": "Molly",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Molly.png"
+    },
+    {
+      "name": "NIO",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/NIO.png"
+    },
+    {
+      "name": "nodeseek",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/nodeseek.png"
+    },
+    {
+      "name": "PingMe",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/PingMe.png"
+    },
+    {
+      "name": "QQMusic",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/QQMusic.png"
+    },
+    {
+      "name": "Qsmusic",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Qsmusic.png"
+    },
+    {
+      "name": "Quark",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Quark.png"
+    },
+    {
+      "name": "SLY",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/SLY.png"
+    },
+    {
+      "name": "T3",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/T3.png"
+    },
+    {
+      "name": "Tld",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Tld.png"
+    },
+    {
+      "name": "Txsp",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Txsp.png"
+    },
+    {
+      "name": "Weibo",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Weibo.png"
+    },
+    {
+      "name": "WeTalk",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/WeTalk.png"
+    },
+    {
+      "name": "Whchd",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Whchd.png"
+    },
+    {
+      "name": "WPS",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/WPS.png"
+    },
+    {
+      "name": "Wycx",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Wycx.png"
+    },
+    {
+      "name": "Xcbwc",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Xcbwc.png"
+    },
+    {
+      "name": "Xxbwc",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Xxbwc.png"
+    },
+    {
+      "name": "Xxcd",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Xxcd.png"
+    },
+    {
+      "name": "Ymxk",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Ymxk.png"
+    },
+    {
+      "name": "Zeekr",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Zeekr.png"
+    },
+    {
+      "name": "Zgyd",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Zgyd.png"
+    }
+  ]
+}

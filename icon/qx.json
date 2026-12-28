@@ -1,6 +1,6 @@
 {
   "name": "HH2XX QuanX",
-  "description": "Quantumult X 应用图标集 Updated: 2026年12月25日",
+  "description": "Quantumult X 应用图标集 Updated: 2026年12月28日",
   "icons": [
     {
       "name": "52pojie",
@@ -19,12 +19,20 @@
       "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/BaiDuTieBa.png"
     },
     {
+      "name": "Bdzqg",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Bdzqg.png"
+    },
+    {
       "name": "Bilibili",
       "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Bilibili.png"
     },
     {
       "name": "CalShot",
       "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/CalShot.png"
+    },
+    {
+      "name": "Cg",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Cg.png"
     },
     {
       "name": "Gd",

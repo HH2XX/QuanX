@@ -1,6 +1,6 @@
 {
   "name": "HH2XX QuanX",
-  "description": "Quantumult X 应用图标集 Updated: 2026年12月28日",
+  "description": "Quantumult X 应用图标集 Updated: 2026年12月29日",
   "icons": [
     {
       "name": "52pojie",
@@ -53,6 +53,10 @@
     {
       "name": "Hldc",
       "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Hldc.png"
+    },
+    {
+      "name": "Hlyl",
+      "url": "https://raw.githubusercontent.com/HH2XX/QuanX/main/icon/qx/Hlyl.png"
     },
     {
       "name": "Hongze",
